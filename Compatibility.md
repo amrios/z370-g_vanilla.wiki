@@ -2,10 +2,16 @@ This table represents the macOS release that each configuration file was tested 
 
 OC0.5.8 is featured in more columns since my recovery USB used OC0.5.8 for quite a while.
 
-## 10.15 Catalina
-
 ### Key
 **SP** - Supplemental Update.
+**OK** - Release successfully applied with no broken features other than the ones listed in the README.
+**GOLD** - Release works, but has some slight visual problems that can be ignored.
+**BAD** - Release experiences major issues that hinders regular use.
+
+
+
+## 10.15 Catalina
+
 
 |             | **10.15.4** | **10.15.4 SP1** | **10.15.5** | **10.15.5 SP1** | **10.15.6** | **10.15.6 SP1** |
 |-------------|-------------|-----------------|-------------|-----------------|-------------|-----------------|
