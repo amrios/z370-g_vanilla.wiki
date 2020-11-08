@@ -2,6 +2,8 @@ This table represents the macOS release that each configuration file was tested 
 
 OC0.5.8 is featured in more columns since my recovery USB used OC0.5.8 for quite a while.
 
+## 10.15 Catalina
+
 ### Key
 **SP** - Supplemental Update.
 
