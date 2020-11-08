@@ -3,9 +3,13 @@ This table represents the macOS release that each configuration file was tested 
 OC0.5.8 is featured in more columns since my recovery USB used OC0.5.8 for quite a while.
 
 ### Key
+
 **SP** - Supplemental Update.
+
 **OK** - Release successfully applied with no broken features other than the ones listed in the README.
+
 **GOLD** - Release works, but has some slight visual problems that can be ignored.
+
 **BAD** - Release experiences major issues that hinders regular use.
 
 
