@@ -1,4 +1,4 @@
-This table represents the macOS release that each configuration file was tested on. Change the configuration file version by accessing the branch. This table suggests functionality, but makes no guarantee or provide justification of support.
+This table represents the macOS release and OpenCore version that each configuration file was tested on. You can access the configuration file used by using the branch menu on GitHub. This table suggests functionality, but doesn't guarantee it.
 
 
 
@@ -6,13 +6,17 @@ This table represents the macOS release that each configuration file was tested 
 
 **SP** - Supplemental Update.
 
-*blank* - Release status unknown. 
+*blank* - Functionality unknown, use with caution.
 
 **OK** - Release successfully applied with no broken features other than the ones listed in the README.
 
 **GOLD** - Release works, but has some slight visual problems that can be ignored.
 
+**BRONZE** - Release boots and functions, but has moderate issues that hinders regular use.
+
 **BAD** - Release experiences major issues that hinders regular use.
+
+**TEST** - Not enough information to determine.
 
 ## 11.0 - Big Sur
 
@@ -20,6 +24,7 @@ UPGRADE: Update applied just like a real Mac, used internal upgrader. No changes
 
 |             | **11.0.1** |
 |-------------|------------|
+| **OC0.6.4** | TEST       |
 | **OC0.6.3** | OK         |
 
 ## 10.15 - Catalina
