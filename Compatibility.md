@@ -24,7 +24,7 @@ UPGRADE: Update applied just like a real Mac, used internal upgrader. No changes
 
 |             | **11.0.1** |
 |-------------|------------|
-| **OC0.6.4** | TEST       |
+| **OC0.6.4** | OK         |
 | **OC0.6.3** | OK         |
 
 ## 10.15 - Catalina
