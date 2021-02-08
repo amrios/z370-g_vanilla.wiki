@@ -22,11 +22,11 @@ This table represents the macOS release and OpenCore version that each configura
 
 UPGRADE: Update applied just like a real Mac, used internal upgrader. No changes needed.
 
-|             | **11.0.1** | **11.1.0** |
-|-------------|------------|------------|
-| **OC0.6.5** | OK         | OK         |
-| **OC0.6.4** | OK         |            |
-| **OC0.6.3** | OK         |            |
+|             | **11.0.1** | **11.1.0** | **11.2.0** |
+|-------------|------------|------------|------------|
+| **OC0.6.5** | OK         | OK         | OK         |
+| **OC0.6.4** | OK         |            |            |
+| **OC0.6.3** | OK         |            |            |
 
 ## 10.15 - Catalina
 
