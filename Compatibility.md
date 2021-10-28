@@ -21,6 +21,7 @@ This table represents the macOS release and OpenCore version that each configura
 ## 12.X - Monterey
 
 UPGRADE: Update applied just like a real Mac, used internal upgrader. No changes needed.
+Sorry for lack of updates, I'm busy right now. I have skipped straight to 0.7.4 rather than doing every update incrementally.
 
 |             | **12.0.1** |
 |-------------|------------|
