@@ -27,15 +27,17 @@ Sorry for lack of updates, I'm busy right now. I have skipped straight to 0.7.4 
 |-------------|------------|
 | **OC0.7.4** | TEST       |
 
+NOTE: (OC0.7.4, 12.0.1) - GPU issue is at least fixed.
+
 ## 11.X - Big Sur
 
 UPGRADE: Update applied just like a real Mac, used internal upgrader. No changes needed.
 
 |             | **11.0.1** | **11.1.0** | **11.2.0** | **11.6.0** |
 |-------------|------------|------------|------------|------------|
-| **OC0.6.7** | OK         | OK         | OK         | BAD        |
-| **OC0.6.6** | OK         | OK         | OK         | TEST       |
-| **OC0.6.5** | OK         | OK         | OK         | TEST       |
+| **OC0.6.7** | OK         | OK         | OK         | BRONZE     |
+| **OC0.6.6** | OK         | OK         | OK         |            |
+| **OC0.6.5** | OK         | OK         | OK         |            |
 | **OC0.6.4** | OK         |            |            |            |
 | **OC0.6.3** | OK         |            |            |            |
 
