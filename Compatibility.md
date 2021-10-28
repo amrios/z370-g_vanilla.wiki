@@ -18,7 +18,7 @@ This table represents the macOS release and OpenCore version that each configura
 
 **TEST** - Not enough information to determine.
 
-## 12.X - Big Sur
+## 12.X - Monterey
 
 UPGRADE: Update applied just like a real Mac, used internal upgrader. No changes needed.
 
